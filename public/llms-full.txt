@@ -35,6 +35,20 @@ Last updated: 23 October 2026 (prices are current).
 - **Optimal Usage**: Family holidays, airport transfers (BLR Kempegowda Airport), corporate senior team transit, weekend getaways (1 to 12 persons).
 - **Price**: ₹4,500 per 8 hr / 80 km; ₹20 per extra km; outstation ₹20–24 per km; driver bata ₹500/day.
 
+### Vehicle Category A2: Force Urbania Luxury Van (15 & 16 Seater, LWB)
+- **Chassis**: High-Tensile Steel Monocoque Unibody Platform (4,400 mm Long Wheelbase)
+- **Engine**: FM 2.6 CR ED TCIC Turbocharged Intercooled Diesel (Mercedes OM616 Heritage), 115 HP @ 2950 RPM, 350 Nm Torque @ 1400–2200 RPM
+- **Seating Capacity**: 15 to 16 Passengers + 1 Chauffeur
+- **Seat Configuration**: 1x2 and 2x1 Executive Reclining Captain Seats with Retractable Armrests and 32-inch Knee Pitch
+- **Cabin Atmosphere & NVH**: Monocoque acoustic insulation (<62 dBA sound level at 80 km/h cruising), 2,005 mm (6 ft 6 in) interior walk-through standing headroom
+- **Air Conditioning**: Triple-Zone High-Capacity Climate Control with Individual Aircraft-Style Overhead Roof Louvers
+- **Passenger Amenities**: Individual Overhead Consoles with LED Reading Lamps and Dual USB Fast-Charging Ports (Type-A & Type-C) per Seat
+- **Luggage Capacity**: Deep Dedicated Rear Cargo Boot Accommodating 16–18 Full-Size Check-in Trolley Suitcases (24"–28") + Continuous Overhead Aircraft Parcel Bins
+- **Safety Architecture**: All 4-Wheel Ventilated Disc Brakes, Bosch ABS + EBD, ESP (Electronic Stability Program), Hill Hold Assist, AIS-140 GPS Telemetry with Panic Buttons, 80 km/h Electronic Speed Governor
+- **Optimal Usage**: VIP corporate delegations, leadership offsites, five-star luxury wedding guest convoys, international BLR airport transfers, and hill-station holiday road trips to Coorg, Ooty, Chikmagalur & Wayanad (12 to 16 persons).
+- **Price**: ₹7,500 per 8 hr / 80 km; ₹10,500 per 12 hr / 120 km; ₹28 per extra km; ₹400 per extra hour; outstation ₹32–36 per km (min 300 km/day); driver bata ₹600/day; Kempegowda Airport (BLR) transfer from ₹4,800.
+- **Canonical Guide**: https://www.shanvitoursandtravels.com/blog-force-urbania-15-16-seater-rental-bangalore
+
 ### Vehicle Category B: Mini Bus (21+1 Seater)
 - **Chassis**: Heavy Mercedes-Benz Platform, Coachwork by Singh Motor Coach Builders
 - **Seating Capacity**: 21 Passengers + 1 Chauffeur

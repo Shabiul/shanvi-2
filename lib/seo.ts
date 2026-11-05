@@ -18,7 +18,7 @@ export function meta(key: Key, path: string, image = "/images/coach/coach-sunset
 }
 
 /** Bump when page content changes; sitemaps report it as <lastmod>. */
-export const LASTMOD = "2026-10-23";
+export const LASTMOD = "2026-11-05";
 
 /** Videos on the site: one source for VideoObject JSON-LD and sitemap-videos.xml (durations measured from the files). */
 export const videos = {

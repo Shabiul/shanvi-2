@@ -29,12 +29,14 @@ Last updated: 23 October 2026 (prices below are current).
 4. **Touring Coach (33+1 Seater, KA 51 AL 7388)**: Full-size touring coach, 2x2 pushback seats, reading lamps, deep underfloor luggage bays. Best for 26–33 passengers, school trips, pilgrimages and inter-state tours.
 5. **Premium Coach (45+1 Seater)**: Full-size coach with 2x2 pushback recliners and a large underfloor luggage hold. Best for 34–45 passengers, corporate events and wedding guests.
 6. **Luxury Coach (49+1 Seater, KA 51 AL 4498)**: Flagship coach with red carpet aisle, plush pushback upholstery, LED entertainment screen and deep cargo holds. Best for 46–50 passengers and wedding convoys.
+7. **Force Urbania Luxury Van (15 & 16 Seater, LWB)**: Flagship 4400 mm Long Wheelbase monocoque luxury van, FM 2.6 CR ED diesel engine (115 HP, 350 Nm torque), executive reclining captain seats (1x2 / 2x1 layout), individual aircraft-style AC louvers with USB chargers, 6.6-ft interior standing headroom, 16–18 suitcase rear cargo boot, all-wheel disc brakes with ESP/ABS, and AIS-140 GPS. Best for 12–16 passengers: VIP delegations, corporate offsites, luxury weddings, and BLR airport transfers.
 
 ## Rental Prices (Bangalore, with driver)
 
 | Vehicle | 8 hr / 80 km local | Extra km / hr | Outstation per km | Driver bata / day |
 |---|---|---|---|---|
 | 12+1 Tempo Traveller | ₹4,500 | ₹20 / ₹250 | ₹20–24 | ₹500 |
+| 15/16 Seater Force Urbania | ₹7,500 | ₹28 / ₹400 | ₹32–36 | ₹600 |
 | 21+1 Mercedes Mini Bus | ₹6,500 | ₹26 / ₹350 | ₹30–34 | ₹600 |
 | 25+1 Mini Coach | ₹7,500 | ₹30 / ₹400 | ₹32–36 | ₹650 |
 | 33+1 Touring Coach | ₹9,500 | ₹35 / ₹450 | ₹38–42 | ₹700 |
@@ -50,8 +52,15 @@ Outstation trips are billed for a minimum of 300 km per calendar day, garage-to-
 - **How many people fit in a 21 seater?** 21 passengers plus the driver; comfortable for 14–21 adults with luggage. For 22–25 use the 25+1 mini coach (₹7,500).
 - **Pickup areas**: anywhere in Bangalore, including Whitefield, Electronic City, Koramangala, Indiranagar, HSR Layout, Marathahalli, Hebbal, Yelahanka, Sarjapur Road, Manyata Tech Park and Kempegowda Airport.
 
+## Force Urbania Luxury Van Rental in Bangalore (15 & 16 Seater)
+
+- **How much does a 15/16 seater Force Urbania cost to rent in Bangalore?** ₹7,500 for 8 hours / 80 km; ₹10,500 for 12 hours / 120 km; ₹28 per extra km and ₹400 per extra hour. Outstation: ₹32–36 per km, minimum 300 km/day, driver bata ₹600/day. Kempegowda Airport (BLR) transfer from ₹4,800.
+- **Why choose Force Urbania over a standard Tempo Traveller?** Built on a monocoque body structure (not a truck ladder frame), reducing body roll to <2.8° and cabin noise to <62 dBA. Features independent front suspension, all 4-wheel ventilated disc brakes with ESP/ABS, 6.6-ft interior standing headroom, and individual aircraft-style AC louvers with USB ports for every seat.
+- **How many people and suitcases fit in the 15/16 seater Urbania?** Accommodates 15 to 16 adult passengers plus the chauffeur in plush reclining captain seats. The dedicated rear cargo boot holds 16–18 large check-in suitcases (24"–28") plus overhead aircraft racks for laptop bags, keeping the passenger floor and aisle completely unobstructed.
+
 ## Key Pages
 
+- [Force Urbania Rental Bangalore (15 & 16 Seater)](https://www.shanvitoursandtravels.com/blog-force-urbania-15-16-seater-rental-bangalore): complete 2026 tariff, luxury specs, captain seating layout, luggage hold, and outstation guide
 - [21 Seater Bus Rental Bangalore](https://www.shanvitoursandtravels.com/21-seater-bus-rental-bangalore): prices, specs, real photos, FAQs
 - [Mini Bus Rental Bangalore](https://www.shanvitoursandtravels.com/mini-bus-rental-bangalore): 21+1 and 25+1 mini buses compared
 - [Fleet & Tariffs](https://www.shanvitoursandtravels.com/fleet): all six vehicles with seat maps and rates
