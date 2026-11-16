@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
 import Image from "@/components/img";
+import { social } from "@/lib/seo";
 import { destinations } from "@/lib/content";
 
 // Attribution required by the Creative Commons licences of the destination photos.
 // A legal notice, not a search landing page: kept out of the index and the sitemaps.
+const title = "Photo Credits | Shanvi Tours & Travels";
+const description = "Attribution for Creative Commons licensed destination photographs used on the Shanvi Tours & Travels website.";
+
 export const metadata: Metadata = {
-  title: "Photo Credits | Shanvi Tours & Travels",
-  description: "Attribution for Creative Commons licensed destination photographs used on the Shanvi Tours & Travels website.",
+  title,
+  description,
   alternates: { canonical: "/photo-credits" },
+  ...social(title, description, "/photo-credits"),
   robots: { index: false, follow: true },
 };
 

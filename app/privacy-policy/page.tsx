@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo";
 import { LegalPage } from "@/components/legal";
 import { site } from "@/lib/content";
 
+const title = "Privacy Policy | Shanvi Tours & Travels";
+const description = "How Shanvi Tours & Travels collects, uses and protects your personal data under the Digital Personal Data Protection Act, 2023, and how to use your rights.";
+
 export const metadata: Metadata = {
-  title: "Privacy Policy | Shanvi Tours & Travels",
-  description: "How Shanvi Tours & Travels collects, uses and protects your personal data under the Digital Personal Data Protection Act, 2023, and how to use your rights.",
+  title,
+  description,
   alternates: { canonical: "/privacy-policy" },
+  ...social(title, description, "/privacy-policy"),
 };
 
 const data = [

@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { social } from "@/lib/seo";
 import { LegalPage } from "@/components/legal";
 import { site } from "@/lib/content";
 
+const title = "Terms & Conditions | Shanvi Tours & Travels";
+const description = "Booking, fare, payment, cancellation and travel terms for bus, mini bus and tempo traveller rentals with Shanvi Tours & Travels in Bangalore.";
+
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Shanvi Tours & Travels",
-  description: "Booking, fare, payment, cancellation and travel terms for bus, mini bus and tempo traveller rentals with Shanvi Tours & Travels in Bangalore.",
+  title,
+  description,
   alternates: { canonical: "/terms-and-conditions" },
+  ...social(title, description, "/terms-and-conditions"),
 };
 
 export default function TermsPage() {

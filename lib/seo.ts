@@ -12,13 +12,25 @@ export function meta(key: Key, path: string, image = "/images/coach/coach-sunset
     description,
     keywords,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, images: [{ url: image }] },
-    twitter: { title, description, images: [image] },
+    // Page-level openGraph/twitter replace the layout's objects, so the shared fields are repeated here.
+    openGraph: { type: "website", siteName: site.name, locale: "en_IN", title, description, url: path, images: [{ url: image, alt: title }] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 
-/** Bump when page content changes; sitemaps report it as <lastmod>. */
+/** Open Graph / Twitter for pages that define their own title and description (legal pages, blog posts). */
+export function social(title: string, description: string, path: string, image = "/images/coach/coach-sunset-side.jpg", type: "website" | "article" = "website"): Pick<Metadata, "openGraph" | "twitter"> {
+  return {
+    openGraph: { type, siteName: site.name, locale: "en_IN", title, description, url: path, images: [{ url: image, alt: title }] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
+  };
+}
+
+/** Fallback <lastmod> for pages without their own date; bump when site-wide content changes. */
 export const LASTMOD = "2026-11-05";
+
+/** Blog posts report the dateModified from their own Article schema. */
+const postLastmod = (p: (typeof posts)[number]) => JSON.stringify(p.schemas).match(/"dateModified":"(\d{4}-\d{2}-\d{2})/)?.[1] ?? LASTMOD;
 
 /** Videos on the site: one source for VideoObject JSON-LD and sitemap-videos.xml (durations measured from the files). */
 export const videos = {
@@ -55,10 +67,11 @@ export function videoSchema(v: (typeof videos)[keyof typeof videos]) {
 }
 
 type SitemapImage = { src: string; alt: string };
+type SitemapPage = { path: string; priority: number; changefreq: "daily" | "weekly" | "monthly"; images: SitemapImage[]; lastmod?: string };
 const album = (id: string) => fleet.find((v) => v.id === id)!.images.filter((p) => !p.shared);
 
 /** Every indexable route, in priority order. Drives sitemap-pages.xml and sitemap-images.xml. */
-export const sitemapPages: { path: string; priority: number; changefreq: "daily" | "weekly" | "monthly"; images: SitemapImage[] }[] = [
+export const sitemapPages: SitemapPage[] = [
   { path: "/", priority: 1, changefreq: "weekly", images: [{ src: "/images/destinations/tajmahal-poster.jpg", alt: "Shanvi Tours & Travels South India tour video" }, ...album("21").slice(0, 2), album("12")[0], ...destinations.map((d) => ({ src: d.img, alt: `${d.attraction}, ${d.name} (${d.state}): bus and tempo traveller trips from Bangalore` }))] },
   { path: "/21-seater-bus-rental-bangalore", priority: 0.95, changefreq: "weekly", images: [...album("21"), ...destinations.filter((d) => ["coorg", "chikmagalur", "mysore"].includes(d.slug)).map((d) => ({ src: d.img, alt: `${d.attraction}, ${d.name}: 21 seater bus trip from Bangalore` }))] },
   { path: "/mini-bus-rental-bangalore", priority: 0.9, changefreq: "weekly", images: [...album("21"), ...album("25")] },
@@ -70,7 +83,7 @@ export const sitemapPages: { path: string; priority: number; changefreq: "daily"
   { path: "/blog", priority: 0.6, changefreq: "weekly", images: [] },
   { path: "/privacy-policy", priority: 0.3, changefreq: "monthly", images: [] },
   { path: "/terms-and-conditions", priority: 0.3, changefreq: "monthly", images: [] },
-  ...posts.map((p) => ({ path: `/${p.slug}`, priority: 0.7, changefreq: "monthly" as const, images: [{ src: p.image, alt: p.imageAlt }] })),
+  ...posts.map((p) => ({ path: `/${p.slug}`, priority: 0.7, changefreq: "monthly" as const, images: [{ src: p.image, alt: p.imageAlt }], lastmod: postLastmod(p) })),
 ];
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -89,7 +102,7 @@ export const sitemapXml = {
       .join("\n")}\n</sitemapindex>`,
   pages: () =>
     `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPages
-      .map((p) => `  <url><loc>${abs(p.path)}</loc><lastmod>${LASTMOD}</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
+      .map((p) => `  <url><loc>${abs(p.path)}</loc><lastmod>${p.lastmod ?? LASTMOD}</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
       .join("\n")}\n</urlset>`,
   images: () =>
     `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${sitemapPages

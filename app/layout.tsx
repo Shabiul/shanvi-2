@@ -21,7 +21,8 @@ export const metadata: Metadata = {
   description:
     "Shanvi Tours & Travels Bangalore: 12+1 to 49+1 seater tempo traveller, mini bus & luxury coach rental with verified driver. 5.0★ Google rated, AIS-140 GPS, 100% Yellow Board, 24/7 dispatch.",
   authors: [{ name: "Shanvi Tours & Travels Bangalore" }],
-  icons: { icon: "/images/fav.png", apple: "/images/apple-touch-icon.png" },
+  // Google favicons must be a multiple of 48px: app/favicon.ico (48x48) plus a 192px PNG.
+  icons: { icon: [{ url: "/images/icon-192.png", sizes: "192x192", type: "image/png" }, { url: "/images/fav.png", sizes: "32x32", type: "image/png" }], apple: "/images/apple-touch-icon.png" },
   openGraph: {
     type: "website",
     siteName: site.name,

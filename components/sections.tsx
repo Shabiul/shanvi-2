@@ -169,7 +169,7 @@ function ReviewCard({ r }: { r: (typeof reviews)[number] }) {
         </span>
         <div>
           <p className="font-extrabold text-ink">{r.name}</p>
-          <p className="text-xs text-subtle">{r.date} · Google</p>
+          <p className="text-xs text-subtle">{r.date ? `${new Date(r.date).toLocaleDateString("en-IN", { month: "short", year: "numeric", timeZone: "Asia/Kolkata" })} · ` : ""}Google</p>
         </div>
         <span className="ml-auto flex text-gold" aria-label={`${r.rating} out of 5 stars`}>
           {Array.from({ length: r.rating }).map((_, i) => (

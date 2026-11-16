@@ -273,8 +273,104 @@ export const faqs = {
 
 export const reviews = [
   {
+    "name": "priya pv",
+    "date": "2026-11-09",
+    "text": "Good drive 🚘 mingle with customers♥️enjoy\nRakesh 🤝",
+    "initials": "PP",
+    "color": "#1a73e8",
+    "rating": 5
+  },
+  {
+    "name": "ningaraj B.M",
+    "date": "2026-10-30",
+    "text": "We enjoyed the ride a lot sir.\nFriendly driver bro Rakesh. Very helpful. Trip was great. Music system dope, Fog is unexpected. Totally a 4DX movie like.\nWe really enjoyed a lot sir, it was an office trip. We danced sang enjoyed and reached home safely. Thanks to driver bhaiya. 5*",
+    "initials": "NB",
+    "color": "#34a853",
+    "rating": 5
+  },
+  {
+    "name": "Govind Swamy",
+    "date": "2026-10-28",
+    "text": "Had a wonderful travel experience! The driver was very polite, professional, and friendly. He drove safely, maintained the vehicle well, and was punctual throughout the journey. His courteous behaviour and excellent driving made the trip comfortable and hassle-free. Highly recommend this travel service, especially for the excellent driver service. Thank you for making the journey pleasant and memorable!",
+    "initials": "GS",
+    "color": "#ea4335",
+    "rating": 5
+  },
+  {
+    "name": "Bharath Bh",
+    "date": "2026-10-28",
+    "text": "Driver Rakesh was very helpful and was very responsive throughout the journey",
+    "initials": "BB",
+    "color": "#fbbc05",
+    "rating": 5
+  },
+  {
+    "name": "Bharath muniraju",
+    "date": "2026-10-28",
+    "text": "Rakesh's Driving:- Safe Driving & friendly behaviour",
+    "initials": "BM",
+    "color": "#673ab7",
+    "rating": 5
+  },
+  {
+    "name": "Pushpalatha",
+    "date": "2026-10-27",
+    "text": "Safe drive well behaved friendly nature",
+    "initials": "P",
+    "color": "#009688",
+    "rating": 5
+  },
+  {
+    "name": "Manya DP",
+    "date": "2026-10-25",
+    "text": "We had a great travel experience with Shanvi Tours and Travels. The vehicle was neat, spacious, and comfortable, and the driver was friendly, punctual, and professional. The entire journey was safe and enjoyable. Their service and coordination were excellent, making our trip stress-free. I would definitely recommend Shanvi Tours and Travels to anyone looking for reliable and affordable travel services. Thank you for making our journey memorable!",
+    "initials": "MD",
+    "color": "#1a73e8",
+    "rating": 5
+  },
+  {
+    "name": "Kalpana B",
+    "date": "2026-10-25",
+    "text": "I am so happy travel with shanvi travels Super service, clean vehicle,  friendly driver",
+    "initials": "KB",
+    "color": "#34a853",
+    "rating": 5
+  },
+  {
+    "name": "Chalmi R",
+    "date": "2026-10-25",
+    "text": "Great service, clean vehicle, friendly driver, and a comfortable journey. Very punctual and reliable. Highly recommended!",
+    "initials": "CR",
+    "color": "#ea4335",
+    "rating": 5
+  },
+  {
+    "name": "Ravindra B naidu",
+    "date": "2026-10-20",
+    "text": "Our Bangalore to kumbakonam navagraha temple trip was comfortable and memorable. The journey was smooth, temples were beautiful, and overall experience was excellent. Thanks to Rakesh.",
+    "initials": "RB",
+    "color": "#fbbc05",
+    "rating": 5
+  },
+  {
+    "name": "Tejas. P",
+    "date": "2026-08-17",
+    "text": "Paisa wasool experience.The trip was comfortable, enjoyable, and memorable. Highly recommended for anyone looking for a reliable tours and travels service!",
+    "initials": "TP",
+    "color": "#673ab7",
+    "rating": 5
+  },
+  {
+    "name": "Shanthu Bubbly",
+    "date": "2026-08-17",
+    "text": "We are grateful for your excellence travel planning and coordination. The entire journey was comfortable and memorable.",
+    "initials": "SB",
+    "color": "#009688",
+    "rating": 5
+  },
+  {
     "name": "Goutham Gowda",
-    "date": "a month ago",
+    "date": null,
     "text": "Good and friendly driver and had a pleasant trip with Shanvi tours and travels. Very good service",
     "initials": "GG",
     "color": "#1a73e8",
@@ -282,7 +378,7 @@ export const reviews = [
   },
   {
     "name": "Ranjitha Gowda",
-    "date": "a month ago",
+    "date": null,
     "text": "Good and clean buses, and the driver is polite and good and safe driving. Super experiences in Shanvi tours and travels bus.",
     "initials": "RG",
     "color": "#34a853",
@@ -290,7 +386,7 @@ export const reviews = [
   },
   {
     "name": "Praveen K",
-    "date": "3 weeks ago",
+    "date": null,
     "text": "Good Service, super interior and exterior, driving was to good. Thank you for Shanvi tours and travels",
     "initials": "PK",
     "color": "#ea4335",
@@ -298,7 +394,7 @@ export const reviews = [
   },
   {
     "name": "Manoj Kumar C",
-    "date": "a month ago",
+    "date": null,
     "text": "Service was very good and communication with driver also friendly",
     "initials": "MK",
     "color": "#fbbc05",
@@ -306,7 +402,7 @@ export const reviews = [
   },
   {
     "name": "Anand H S",
-    "date": "a month ago",
+    "date": null,
     "text": "Good experience good driver and maintain",
     "initials": "AH",
     "color": "#673ab7",
@@ -314,7 +410,7 @@ export const reviews = [
   },
   {
     "name": "Chetan Chetu",
-    "date": "2 months ago",
+    "date": null,
     "text": "Good service and good vehicles and good response for office",
     "initials": "CC",
     "color": "#009688",
@@ -322,7 +418,7 @@ export const reviews = [
   },
   {
     "name": "Vinay Kumar",
-    "date": "a month ago",
+    "date": null,
     "text": "Good travel and very good, nice, clean bus",
     "initials": "VK",
     "color": "#e91e63",
@@ -330,7 +426,7 @@ export const reviews = [
   },
   {
     "name": "Sunil Kumar",
-    "date": "3 months ago",
+    "date": null,
     "text": "Good and clean bus, polite driver, safe and comfortable journey. Super experience with Shanvi Tours & Travels",
     "initials": "SK",
     "color": "#00bcd4",
@@ -338,7 +434,7 @@ export const reviews = [
   },
   {
     "name": "Varun H K",
-    "date": "a month ago",
+    "date": null,
     "text": "Good service",
     "initials": "VH",
     "color": "#3f51b5",
@@ -346,7 +442,7 @@ export const reviews = [
   },
   {
     "name": "Ranjith Kumar",
-    "date": "a month ago",
+    "date": null,
     "text": "Super trip",
     "initials": "RK",
     "color": "#ff5722",
@@ -354,7 +450,7 @@ export const reviews = [
   },
   {
     "name": "Bharath Bg",
-    "date": "a month ago",
+    "date": null,
     "text": "Super service",
     "initials": "BB",
     "color": "#4caf50",
@@ -362,7 +458,7 @@ export const reviews = [
   },
   {
     "name": "Arun Kumar",
-    "date": "2 months ago",
+    "date": null,
     "text": "Good and neat clean vehicle and good response",
     "initials": "AK",
     "color": "#795548",
@@ -592,7 +688,7 @@ export const posts = [
         "dateModified": "2026-10-13T10:00:00+05:30",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://www.shanvitoursandtravels.com/blog-21-seater-mini-bus-rental-bangalore.php"
+          "@id": "https://www.shanvitoursandtravels.com/blog-21-seater-mini-bus-rental-bangalore"
         }
       },
       {
@@ -670,7 +766,7 @@ export const posts = [
         "dateModified": "2026-10-13T10:00:00+05:30",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://www.shanvitoursandtravels.com/blog-tempo-traveller-vs-21-seater-bus.php"
+          "@id": "https://www.shanvitoursandtravels.com/blog-tempo-traveller-vs-21-seater-bus"
         }
       }
     ]
@@ -713,7 +809,7 @@ export const posts = [
         "dateModified": "2026-10-13T10:00:00+05:30",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://www.shanvitoursandtravels.com/blog-weekend-road-trips-bangalore-21-seater.php"
+          "@id": "https://www.shanvitoursandtravels.com/blog-weekend-road-trips-bangalore-21-seater"
         }
       }
     ]
@@ -761,7 +857,7 @@ export const posts = [
         "dateModified": "2026-10-13T10:00:00+05:30",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://www.shanvitoursandtravels.com/blog-corporate-team-outing-bus-bangalore.php"
+          "@id": "https://www.shanvitoursandtravels.com/blog-corporate-team-outing-bus-bangalore"
         }
       }
     ]

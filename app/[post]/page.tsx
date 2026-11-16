@@ -8,6 +8,7 @@ import { CtaBanner } from "@/components/sections";
 import { JsonLd } from "@/components/ui";
 import { Reveal } from "@/components/motion";
 import { posts } from "@/lib/generated";
+import { social } from "@/lib/seo";
 
 // Blog articles keep their legacy root-level URLs (/blog-21-seater-...).
 export const dynamicParams = false;
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ post: str
     description: p.description,
     keywords: p.keywords,
     alternates: { canonical: `/${p.slug}` },
-    openGraph: { type: "article", title: p.metaTitle, description: p.description, url: `/${p.slug}`, images: [{ url: p.image }] },
+    ...social(p.metaTitle, p.description, `/${p.slug}`, p.image, "article"),
   };
 }
 
