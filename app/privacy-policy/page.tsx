@@ -21,7 +21,7 @@ const data = [
   ["Billing details: company name, GSTIN, billing address", "Shared by corporate customers who need a GST invoice", "To issue GST-compliant tax invoices"],
   ["Payment records: amount, date, UPI or bank reference", "When you pay by UPI, bank transfer, card or cash", "Accounting and tax compliance. Card payments are handled by the bank or payment terminal; we never ask for card numbers, PINs or UPI passwords over the phone or WhatsApp"],
   ["Technical data: IP address, browser type, pages requested, time of request", "Automatically, by our website host's server logs", "To keep the website secure and running"],
-  ["Usage data: pages viewed, clicks, scrolling and mouse movement, device and browser type, approximate location from your IP address, and session recordings with form entries masked", "Automatically, through Microsoft Clarity, which uses cookies", "To understand how visitors use the website and improve it. We do not use advertising trackers, and we never use this data to identify you or for advertising"],
+  ["Usage data: pages viewed, clicks, scrolling and mouse movement, device and browser type, approximate location from your IP address, and session recordings with form entries masked", "Automatically, through Microsoft Clarity and the Google analytics tools we load with Google Tag Manager, which use cookies", "To understand how visitors use the website and improve it. We never sell this data or use it to identify you"],
 ];
 
 export default function PrivacyPolicyPage() {
@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
       </p>
 
       <h2 id="what-we-collect">2. Personal data we collect and why</h2>
-      <p>You do not need to share any personal details to browse this website. When you browse, our host and Microsoft Clarity record technical and usage data automatically, as listed below. Everything else we collect only when you contact us or book a trip:</p>
+      <p>You do not need to share any personal details to browse this website. When you browse, our host, Microsoft Clarity and Google analytics tools record technical and usage data automatically, as listed below. Everything else we collect only when you contact us or book a trip:</p>
       <div className="overflow-x-auto">
         <table>
           <thead>
@@ -88,7 +88,7 @@ export default function PrivacyPolicyPage() {
           <strong>The driver assigned to your trip</strong>: the lead passenger&apos;s name, phone number, pickup point and itinerary.
         </li>
         <li>
-          <strong>Service providers</strong> that help us operate: our website host (Vercel Inc.), WhatsApp (Meta Platforms) for messages, Google (Google Sheets and Apps Script) for our enquiry register, Microsoft (Clarity) for website usage analytics, and our telecom provider for calls. You can block Clarity&apos;s cookies in your browser settings; the website works normally without them. They process data only to provide their service.
+          <strong>Service providers</strong> that help us operate: our website host (Vercel Inc.), WhatsApp (Meta Platforms) for messages, Google (Google Sheets and Apps Script) for our enquiry register, Microsoft (Clarity) and Google (Tag Manager and the analytics tools it loads) for website usage analytics, and our telecom provider for calls. You can block these cookies in your browser settings; the website works normally without them. They process data only to provide their service.
         </li>
         <li>
           <strong>Government authorities</strong> (such as transport, tax or police authorities) when required by law.
