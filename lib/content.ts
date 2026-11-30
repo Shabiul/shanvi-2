@@ -11,9 +11,11 @@ export const site = {
   email: "info@shanvitoursandtravels.com",
   whatsapp: "919611120023",
   maps: "https://maps.app.goo.gl/xzitq4A2wqQ5V18X7",
-  address: "#2472/1, 3rd Block, SMV Layout, Doddabasthihalli, Near Vijaya Hospital, Nagadevanahalli, Bangalore - 560056",
-  rating: "5.0",
-  reviewCount: 25,
+  // Matches the Google Business Profile exactly (name, address, PIN): keep them in sync.
+  address: "#2472/1, 3rd Block, Dodda Basti Main Road, Near Vijaya Hospital, Nagadevanahalli, SMV Layout, Bengaluru - 560110",
+  // From the Google Business Profile, 30 Nov 2026. Update both when the profile changes.
+  rating: "4.9",
+  reviewCount: 103,
   since: 2013,
 };
 
@@ -353,10 +355,9 @@ export const areas = [
 ];
 
 export const credentials = [
-  "5.0★ Google rating",
+  `${site.rating}★ Google rating`,
   "100% Yellow Board fleet",
   "AIS-140 GPS on every vehicle",
-  "All India Tourist Permit",
   "GST invoicing",
   "Police-verified drivers",
   "24/7 live dispatch",
@@ -367,7 +368,7 @@ export const stats = [
   { value: 12, suffix: "+", label: "Years on the road", sub: "Since 2013" },
   { value: 10000, suffix: "+", label: "Trips completed", sub: "Group journeys" },
   { value: 1.2, suffix: "M+", label: "Passenger-km", sub: "Navigated safely", decimals: 1 },
-  { value: 5, suffix: "", label: "States covered", sub: "All India Tourist Permit" },
+  { value: 5, suffix: "", label: "States covered", sub: "Karnataka, Kerala, TN, AP, Telangana" },
 ];
 
 export const process = [

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "@/components/img";
 import { BatteryCharging, Gauge, MapPinned, Music, Snowflake, Sofa, Stethoscope, Briefcase } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
@@ -24,7 +25,7 @@ export default function FleetPage() {
         eyebrow="Real fleet specifications"
         title="Our commercial fleet"
         accent="at a glance"
-        lede="Six standardized passenger classes, each backed by real vehicle photography, exact seating capacity, and All India Tourist Permits"
+        lede="Six standardized passenger classes, each backed by real vehicle photography, exact seating capacity, and published rates"
         image="/images/coach/coach-front-dusk.jpg"
         imageAlt="Shanvi Tours & Travels luxury coach front view at dusk, Bangalore fleet"
         position="center 40%"
@@ -46,9 +47,13 @@ export default function FleetPage() {
 
       <section className="alt py-24">
         <div className="wrap">
-          <AnswerBox title="Quick Guide: Which Vehicle Size is Right for Your Group?" chips={["100% Real Fleet Photos (No Stock Images)", "AIS-140 GPS Telemetry & Speed Governors", "Pushback Reclining Seats in Every Coach", "5.0 Rating (25 Verified Google Reviews)"]}>
+          <AnswerBox title="Quick Guide: Which Vehicle Size is Right for Your Group?" chips={["100% Real Fleet Photos (No Stock Images)", "AIS-140 GPS Telemetry & Speed Governors", "Pushback Reclining Seats in Every Coach", `${site.rating} Rating (${site.reviewCount} Verified Google Reviews)`]}>
             <p>
               Shanvi Tours &amp; Travels operates six distinct passenger seating capacities in Bangalore to prevent overbooking or paying for empty seats: <strong>1) 12+1 Seater Tempo Traveller</strong> (ideal for 8–12 passengers; families, airport pickups, small corporate teams); <strong>2) 21+1 Seater Mercedes-Chassis Mini Bus</strong> (ideal for 13–21 passengers; college departments, office outings); <strong>3) 25+1 Seater Mini Coach</strong> (ideal for 22–25 passengers; office outings, extended families); <strong>4) 33+1 Seater Touring Coach</strong> (ideal for 26–33 passengers; pilgrimage tours, school trips, inter-state holidays); <strong>5) 45+1 Seater Premium Coach</strong> (ideal for 34–45 passengers; corporate events, wedding guests); <strong>6) 49+1 Seater Luxury Bus</strong> (ideal for 46–50 passengers; wedding guest convoys, corporate conferences, student batches). All vehicles feature high-capacity dual AC, AIS-140 GPS tracking, pushback seats, and yellow-board commercial registration.
+            </p>
+            <p>
+              For 10 to 16 passengers who want more comfort than a tempo traveller, we also run a <strong>15 / 16 seater Force Urbania</strong> luxury van from ₹7,500 for 8 hours / 80 km. See{" "}
+              <Link href="/force-urbania-rental-bangalore" className="font-bold text-forest underline decoration-forest/30 underline-offset-4">Force Urbania rental in Bangalore</Link>.
             </p>
           </AnswerBox>
         </div>
@@ -87,7 +92,6 @@ export default function FleetPage() {
                     ["Extra km / hr", `₹${v.extraKm}/km · ₹${v.extraHr}/hr`],
                     ["Outstation", `${rateText(v)}/km + bata ₹${v.bata}/day`],
                     ["Plate", v.plate || "Assigned at booking"],
-                    ["Permit", "All India Tourist Permit (AITP)"],
                   ].map(([k, val], j) => (
                     <div key={k} className={`flex justify-between gap-4 px-5 py-3.5 text-sm ${j % 2 ? "" : "bg-white/[0.03]"}`}>
                       <dt className="text-muted">{k}</dt>
@@ -157,14 +161,14 @@ export default function FleetPage() {
             "@type": "ListItem",
             position: i + 1,
             item: {
-              "@type": ["Vehicle", "Product"],
-              name: `Shanvi Tours & Travels ${v.name} ${v.seats}`,
-              vehicleSeatingCapacity: v.capacity + 1,
+              // Rentals with a driver, not goods for sale: Service, so Google doesn't treat them as Product / Merchant listings.
+              "@type": "Service",
+              name: `${v.seats} ${v.name} rental with driver, Bangalore`,
+              serviceType: "Bus rental with driver",
               image: site.url + v.images[0].src,
               description: v.desc,
-              vehicleConfiguration: v.seats,
-              fuelType: "Diesel",
-              offers: { "@type": "Offer", priceCurrency: "INR", price: String(v.local), availability: "https://schema.org/InStock", url: `${site.url}/fleet#${v.anchor}` },
+              areaServed: { "@type": "City", name: "Bangalore" },
+              offers: { "@type": "Offer", name: "8 hours / 80 km Bangalore package", priceCurrency: "INR", price: String(v.local), availability: "https://schema.org/InStock", url: `${site.url}/fleet#${v.anchor}` },
               provider: { "@id": `${site.url}/#organization` },
             },
           })),

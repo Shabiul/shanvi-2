@@ -51,7 +51,7 @@ export default function MiniBusPage() {
               <strong>Mini bus rental in Bangalore</strong> with Shanvi Tours &amp; Travels costs <strong>₹6,500 for the 21+1 seater</strong> and <strong>₹7,500 for the 25+1 seater</strong> for a local 8-hour / 80-kilometre package. Extra distance is ₹26 per km (21+1) or ₹30 per km (25+1). Outstation trips cost ₹30 to ₹34 per km for the 21+1 and ₹32 to ₹36 per km for the 25+1, billed for a minimum of 300 km a day plus a driver bata of ₹600 to ₹650 a day.
             </p>
             <p>
-              Both vehicles run on commercial <strong>Yellow Board</strong> registration under the Karnataka Motor Vehicles Rules with an <strong>All India Tourist Permit</strong>, <strong>AIS-140 GPS</strong> tracking and an 80 km/h speed governor, and both are small enough for ghat roads to Ooty, Coorg and Chikmagalur. Tolls, parking and interstate permits are charged at actuals with GST invoices.
+              Both vehicles run on commercial <strong>Yellow Board</strong> registration under the Karnataka Motor Vehicles Rules with <strong>AIS-140 GPS</strong> tracking and an 80 km/h speed governor, and both are small enough for ghat roads to Ooty, Coorg and Chikmagalur. Tolls, parking and interstate permits are charged at actuals with GST invoices.
             </p>
           </AnswerBox>
         </div>
@@ -188,7 +188,7 @@ export default function MiniBusPage() {
               price: String(v.local),
               priceCurrency: "INR",
               availability: "https://schema.org/InStock",
-              itemOffered: { "@type": "Product", name: `${v.seats} ${v.name}`, image: site.url + v.images[0].src },
+              itemOffered: { "@type": "Service", name: `${v.seats} ${v.name} rental with driver`, image: site.url + v.images[0].src },
             })),
           },
         }}

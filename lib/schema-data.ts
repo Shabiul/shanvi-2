@@ -26,13 +26,14 @@ export const organizationSchema = {
   "name": "Shanvi Tours & Travels",
   "legalName": "Shanvi Tours & Travels Bangalore",
   "alternateName": [
+    "Shanvi Tours And Travels",
     "Shanvi Travels Bangalore",
     "Shanvi Bus Rental Bangalore",
     "Shanvi Tours Bangalore",
     "Shanvi Tours & Travels Doddabasthihalli",
     "Shanvi Tours & Travels SMV Layout"
   ],
-  "disambiguatingDescription": "Shanvi Tours & Travels Bangalore is an independent commercial passenger transport service based in Nagadevanahalli, Bangalore, Karnataka (PIN 560056) operating Yellow-Board buses with drivers since 2013. We are not affiliated with third-party bus operators of similar names in Indore, Lucknow, Noida, or RedBus booking agents.",
+  "disambiguatingDescription": "Shanvi Tours & Travels Bangalore is an independent commercial passenger transport service based in Nagadevanahalli, Bangalore, Karnataka (PIN 560110) operating Yellow-Board buses with drivers since 2013. We are not affiliated with third-party bus operators of similar names in Indore, Lucknow, Noida, or RedBus booking agents.",
   "slogan": "Bangalore's Trusted Mini Bus & Bus Rental Service Since 2013",
   "foundingDate": "2013",
   "founder": {
@@ -88,22 +89,21 @@ export const organizationSchema = {
     "Continuous Shuttle Loops Between Guest Hotels and Reception Venues",
     "School and College Excursion Bus Hire",
     "Pilgrimage Bus Rental Tirupati Dharmasthala",
-    "Outstation Bus Hire Karnataka South India",
-    "All India Tourist Permit Commercial Buses"
+    "Outstation Bus Hire Karnataka South India"
   ],
   "hasMap": "https://maps.app.goo.gl/xzitq4A2wqQ5V18X7",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "#2472/1, 3rd Block, SMV Layout, Doddabasthihalli, Near Vijaya Hospital, Nagadevanahalli",
-    "addressLocality": "Bangalore",
+    "streetAddress": "No 2472/1, 3rd Block, Dodda Basti Main Road, Near Vijaya Hospital, Nagadevanahalli, SMV Layout",
+    "addressLocality": "Bengaluru",
     "addressRegion": "Karnataka",
-    "postalCode": "560056",
+    "postalCode": "560110",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 12.9634,
-    "longitude": 77.5099
+    "latitude": 12.9401,
+    "longitude": 77.4822
   },
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
@@ -241,8 +241,8 @@ export const organizationSchema = {
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 12.9634,
-      "longitude": 77.5099
+      "latitude": 12.9401,
+      "longitude": 77.4822
     },
     "geoRadius": "50000"
   },

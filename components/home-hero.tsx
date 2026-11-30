@@ -30,7 +30,7 @@ export function HomeHero() {
         <div className="max-w-2xl text-white">
           <motion.div className="flex flex-wrap items-center gap-2.5" {...up(0.1)}>
             <a href={site.maps} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-2 text-xs font-bold backdrop-blur-md ring-1 ring-white/25">
-              <Star className="h-3.5 w-3.5 fill-gold text-gold" /> 5.0 · 25 Google reviews
+              <Star className="h-3.5 w-3.5 fill-gold text-gold" /> {site.rating} · {site.reviewCount} Google reviews
             </a>
             <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-2 text-xs font-bold backdrop-blur-md ring-1 ring-white/25">
               <ShieldCheck className="h-4 w-4" /> Yellow Board · Since 2013

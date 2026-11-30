@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Shanvi Tours & Travels Bangalore: 12+1 to 49+1 seater tempo traveller, mini bus & luxury coach rental with verified driver. 5.0★ Google rated, AIS-140 GPS, 100% Yellow Board, 24/7 dispatch.",
+    `Shanvi Tours & Travels Bangalore: 12+1 to 49+1 seater tempo traveller, mini bus & luxury coach rental with verified driver. ${site.rating}★ Google rated, AIS-140 GPS, 100% Yellow Board, 24/7 dispatch.`,
   authors: [{ name: "Shanvi Tours & Travels Bangalore" }],
   // Google favicons must be a multiple of 48px: app/favicon.ico (48x48) plus a 192px PNG.
   icons: { icon: [{ url: "/images/icon-192.png", sizes: "192x192", type: "image/png" }, { url: "/images/fav.png", sizes: "32x32", type: "image/png" }], apple: "/images/apple-touch-icon.png" },
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
-  other: { "geo.region": "IN-KA", "geo.placename": "Bangalore, Karnataka, India", "geo.position": "12.9634;77.5099", ICBM: "12.9634, 77.5099" },
+  other: { "geo.region": "IN-KA", "geo.placename": "Bangalore, Karnataka, India", "geo.position": "12.9401;77.4822", ICBM: "12.9401, 77.4822" },
 };
 
 export const viewport: Viewport = { themeColor: "#fbfaf7", width: "device-width", initialScale: 1 };

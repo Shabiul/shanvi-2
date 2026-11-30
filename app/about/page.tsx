@@ -44,9 +44,9 @@ export default function AboutPage() {
 
       <section className="alt py-24">
         <div className="wrap">
-          <AnswerBox title="Corporate Profile & Regulatory Credentials" chips={["Established: 2013 (12+ Years Active)", "Founder: Pradeep H.B.", "Headquarters: Nagadevanahalli, Bangalore", "Regulatory: Yellow Board & AITP Compliant", "5.0 Rating (25 Verified Google Reviews)"]}>
+          <AnswerBox title="Corporate Profile & Regulatory Credentials" chips={["Established: 2013 (12+ Years Active)", "Founder: Pradeep H.B.", "Headquarters: Nagadevanahalli, Bangalore", "Regulatory: Yellow Board Commercial Fleet", `${site.rating} Rating (${site.reviewCount} Verified Google Reviews)`]}>
             <p>
-              Founded in 2013 by <strong>Pradeep H.B.</strong>, <strong>Shanvi Tours &amp; Travels</strong> is a registered commercial passenger transport company headquartered at SMV Layout, Nagadevanahalli, Bangalore (PIN 560056). For over <strong>12 years</strong>, the company has operated an owned fleet of <strong>12+1, 21+1, 33+1, and 49+1 seater AC vehicles</strong> under the <strong>Motor Vehicles Act, 1988</strong> and <strong>Karnataka Motor Vehicles Rules, 1989</strong>. With more than <strong>10,000 completed group journeys</strong> and <strong>1,200,000+ passenger-kilometers navigated safely</strong>, we maintain a 100% Yellow-Board commercial registration with <strong>All India Tourist Permits (AITP)</strong> across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana.
+              Founded in 2013 by <strong>Pradeep H.B.</strong>, <strong>Shanvi Tours &amp; Travels</strong> is a registered commercial passenger transport company headquartered at SMV Layout, Nagadevanahalli, Bengaluru (PIN 560110). For over <strong>12 years</strong>, the company has operated an owned fleet of <strong>12+1, 21+1, 33+1, and 49+1 seater AC vehicles</strong> under the <strong>Motor Vehicles Act, 1988</strong> and <strong>Karnataka Motor Vehicles Rules, 1989</strong>. With more than <strong>10,000 completed group journeys</strong> and <strong>1,200,000+ passenger-kilometers navigated safely</strong>, we maintain a 100% Yellow-Board commercial fleet and run trips across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana.
             </p>
           </AnswerBox>
         </div>

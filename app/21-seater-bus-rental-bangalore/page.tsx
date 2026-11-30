@@ -101,7 +101,7 @@ export default function Seater21Page() {
           </Btn>
         </div>
         <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold text-muted">
-          {["KA 51 AB 8485 (Yellow Board)", "All India Tourist Permit (AITP)", "GST Invoices Provided", "Zero Hidden Charges"].map((x) => (
+          {["KA 51 AB 8485 (Yellow Board)", "AIS-140 GPS Tracking", "GST Invoices Provided", "Zero Hidden Charges"].map((x) => (
             <li key={x} className="flex items-center gap-2">
               <BadgeCheck className="h-4 w-4 text-forest" /> {x}
             </li>
@@ -116,7 +116,7 @@ export default function Seater21Page() {
               Renting a <strong>21 seater mini bus in Bangalore</strong> with Shanvi Tours &amp; Travels costs <strong>₹6,500 for a local 8-hour / 80-kilometer city package</strong> (additional distance at ₹26/km and extra hours at ₹350/hr). For outstation journeys across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana, the tariff is <strong>₹30 to ₹34 per kilometer</strong> with a standard minimum billing of 300 km/day and a driver bata of <strong>₹600/day</strong>.
             </p>
             <p>
-              Our 21+1 vehicle (Registration <strong>KA 51 AB 8485</strong>) is an executive coach on a Mercedes-Benz chassis fabricated by <strong>Singh Motor Coach Builders</strong>. It is equipped with <strong>2x2 luxury pushback reclining seats</strong>, dual heavy-duty air conditioning, mobile phone charging points at every row, an LED TV infotainment system, a microphone for tour commentary, and a dedicated boot space accommodating 18 to 20 medium suitcases. The vehicle operates with a valid <strong>All India Tourist Permit (AITP)</strong> and <strong>AIS-140 GPS telemetry</strong>, making it the highest-rated transport solution in Bangalore for groups of 14 to 21 passengers.
+              Our 21+1 vehicle (Registration <strong>KA 51 AB 8485</strong>) is an executive coach on a Mercedes-Benz chassis fabricated by <strong>Singh Motor Coach Builders</strong>. It is equipped with <strong>2x2 luxury pushback reclining seats</strong>, dual heavy-duty air conditioning, mobile phone charging points at every row, an LED TV infotainment system, a microphone for tour commentary, and a dedicated boot space accommodating 18 to 20 medium suitcases. The vehicle is fitted with <strong>AIS-140 GPS telemetry</strong>, making it the highest-rated transport solution in Bangalore for groups of 14 to 21 passengers.
             </p>
           </AnswerBox>
         </div>
@@ -296,35 +296,11 @@ export default function Seater21Page() {
             { "@type": "Offer", name: "8 hours / 80 km Bangalore package", price: String(v21.local), priceCurrency: "INR", availability: "https://schema.org/InStock" },
             { "@type": "Offer", name: "12 hours / 120 km Bangalore package", price: "9000", priceCurrency: "INR", availability: "https://schema.org/InStock" },
             { "@type": "Offer", name: "Bangalore airport (BLR) transfer", price: "4200", priceCurrency: "INR", availability: "https://schema.org/InStock" },
+            { "@type": "Offer", name: "Outstation per km rate", priceCurrency: "INR", priceSpecification: { "@type": "UnitPriceSpecification", price: String(v21.rateMin), maxPrice: String(v21.rateMax), priceCurrency: "INR", unitCode: "KMT" }, availability: "https://schema.org/InStock" },
           ],
         }}
       />
 
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": ["Vehicle", "Product"],
-          name: "Shanvi Tours & Travels 21+1 Seater Mercedes Mini Bus Bangalore",
-          image: `${site.url}/images/fleet/mini-bus-exterior.jpg`,
-          description: "Executive 21+1 Seater Mercedes-Chassis Mini Coach with 2x2 luxury pushback reclining seats, dual air conditioning, AIS-140 GPS telemetry, and professional driver in Bangalore.",
-          vehicleConfiguration: "21+1 Seater (2x2 Pushback Layout)",
-          vehicleSeatingCapacity: 22,
-          fuelType: "Diesel",
-          brand: { "@type": "Brand", name: "Singh Motor Coach / Mercedes-Benz Chassis" },
-          offers: {
-            "@type": "AggregateOffer",
-            priceCurrency: "INR",
-            lowPrice: String(v21.local),
-            highPrice: "9000",
-            offerCount: "2",
-            offers: [
-              { "@type": "Offer", name: "Local Bangalore 8-Hour / 80-Km Package", price: String(v21.local), priceCurrency: "INR", availability: "https://schema.org/InStock" },
-              { "@type": "Offer", name: "Outstation per Kilometer Rate", price: String(v21.rateMin), priceCurrency: "INR", priceSpecification: { "@type": "UnitPriceSpecification", price: String(v21.rateMin), maxPrice: String(v21.rateMax), priceCurrency: "INR", unitCode: "KMT" }, availability: "https://schema.org/InStock" },
-            ],
-          },
-          provider: { "@id": `${site.url}/#organization` },
-        }}
-      />
       <CtaBanner title="Ready to reserve the" accent="Mercedes mini coach?" text="Peak weekends and wedding dates book out fast. Speak directly with our dispatch manager Pradeep H.B. to lock in your dates with zero surge pricing." primary={{ href: "/contact?vehicle=21-seater", label: "Request instant quotation" }} image="/images/fleet/mini-bus-exterior.jpg" />
     </>
   );

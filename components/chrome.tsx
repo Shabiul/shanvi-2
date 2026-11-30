@@ -171,7 +171,7 @@ export function Footer() {
               Bangalore-based commercial passenger fleet operator founded in 2013 by Pradeep H.B. — 12+1 Tempo Traveller, 21+1 Mini Bus, 33+1 Bus, and 49+1 Luxury Bus with verified drivers. 100% Yellow-Board registered under Karnataka Motor Vehicles Rules.
             </p>
             <a href={site.maps} target="_blank" rel="noopener" className="mt-6 inline-flex items-center gap-3 rounded-full border border-line px-4 py-2 text-sm font-bold hover:border-forest">
-              <span className="text-gold">★★★★★</span> 5.0 · 25 Google reviews
+              <span className="text-gold">★★★★★</span> {site.rating} · {site.reviewCount} Google reviews
             </a>
           </div>
           <div>
@@ -194,6 +194,9 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/mini-bus-rental-bangalore" className="text-muted hover:text-forest">Mini Bus Rental Bangalore</Link>
+              </li>
+              <li>
+                <Link href="/force-urbania-rental-bangalore" className="text-muted hover:text-forest">Force Urbania Rental</Link>
               </li>
               {services.map((s) => (
                 <li key={s.id}>

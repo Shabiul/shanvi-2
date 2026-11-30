@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="23 October 2026"
+      updated="30 November 2026"
       intro={
         <p>
           This notice explains what personal data <strong className="text-ink">Shanvi Tours &amp; Travels</strong> collects, why, and the rights you have under India&apos;s <strong className="text-ink">Digital Personal Data Protection Act, 2023</strong> (&ldquo;DPDP Act&rdquo;), the Digital Personal Data Protection Rules, 2025, and the Information Technology Act, 2000 and its rules. We collect only what we need to answer your enquiry and run your trip.
@@ -65,13 +65,13 @@ export default function PrivacyPolicyPage() {
 
       <h2 id="how-forms-work">3. How our enquiry forms work</h2>
       <p>
-        Our website forms do not store your details on our servers. When you press send, the form opens <strong>WhatsApp</strong> with your message pre-filled, and the details reach us only when you send that message from your own WhatsApp account. WhatsApp is operated by WhatsApp LLC (Meta Platforms) and handles the message under its own terms and privacy policy. We then keep the conversation on our business WhatsApp to serve your booking.
+        When you press send on one of our website forms, two things happen. The form opens <strong>WhatsApp</strong> with your message pre-filled, which reaches us when you send it from your own WhatsApp account; WhatsApp is operated by WhatsApp LLC (Meta Platforms) and handles the message under its own terms and privacy policy. At the same time, the details you entered are saved to our <strong>enquiry register</strong>, a Google Sheet in our Google account, so that we can reply even if the WhatsApp message is never sent. The register holds only what you typed into the form, the page you sent it from, the time, and your consent record. We keep the WhatsApp conversation and the register entry to serve your enquiry and booking.
       </p>
 
       <h2 id="legal-basis">4. Consent and other lawful grounds</h2>
       <ul>
         <li>
-          <strong>Consent:</strong> our enquiry forms ask you to tick a box agreeing to this notice before you send. Each WhatsApp enquiry from our forms records that consent with the date, time and the version of this notice.
+          <strong>Consent:</strong> our enquiry forms ask you to tick a box agreeing to this notice before you send. Each enquiry from our forms records that consent, with the date, time and the version of this notice, in the WhatsApp message and in our enquiry register.
         </li>
         <li>
           <strong>Data you share voluntarily for a specific purpose</strong> (for example, calling or messaging us for a quote) is used for that purpose, as allowed by Section 7 of the DPDP Act.
@@ -87,7 +87,7 @@ export default function PrivacyPolicyPage() {
           <strong>The driver assigned to your trip</strong>: the lead passenger&apos;s name, phone number, pickup point and itinerary.
         </li>
         <li>
-          <strong>Service providers</strong> that help us operate: our website host (Vercel Inc.), WhatsApp (Meta Platforms) for messages, and our telecom provider for calls. They process data only to provide their service.
+          <strong>Service providers</strong> that help us operate: our website host (Vercel Inc.), WhatsApp (Meta Platforms) for messages, Google (Google Sheets and Apps Script) for our enquiry register, and our telecom provider for calls. They process data only to provide their service.
         </li>
         <li>
           <strong>Government authorities</strong> (such as transport, tax or police authorities) when required by law.

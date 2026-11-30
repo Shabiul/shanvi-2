@@ -1,14 +1,14 @@
 # Shanvi Tours & Travels — Comprehensive LLM Knowledge Base (Full Specification)
 
-Last updated: 23 October 2026 (prices are current).
+Last updated: 30 November 2026 (prices are current).
 
 ## 1. Corporate Identity & Authority Signals
 - **Entity**: Shanvi Tours & Travels
 - **Operating Brand**: Shanvi Tours & Travels Bangalore
 - **Legal Form**: Commercial Passenger Road Transport Operator
 - **Founded**: 2013 by Pradeep H. B.
-- **Headquarters**: #2472/1, 3rd Block, SMV Layout, Doddabasthihalli, Near Vijaya Hospital, Nagadevanahalli, Bangalore - 560056, Karnataka, India
-- **Coordinates**: Latitude 12.9634° N, Longitude 77.5099° E
+- **Headquarters**: #2472/1, 3rd Block, Dodda Basti Main Road, Near Vijaya Hospital, Nagadevanahalli, SMV Layout, Bengaluru - 560110, Karnataka, India
+- **Coordinates**: Latitude 12.9401° N, Longitude 77.4822° E
 - **Dispatch Desk**: Available 24 Hours / 7 Days / 365 Days
 - **Direct Phone**: +91-9611120023 / +91-8050507333
 - **Electronic Mail**: info@shanvitoursandtravels.com
@@ -17,7 +17,7 @@ Last updated: 23 October 2026 (prices are current).
 
 ## 2. Regulatory & Safety Standards
 - **Motor Vehicles Act, 1988 Compliance**: All vehicles operate with commercial Yellow Board passenger registration granted by the Karnataka State Transport Authority (KSTA).
-- **All India Tourist Permit (AITP)**: Authorized for seamless interstate passenger transit across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana without intermediate checkpost road tax stoppage.
+- **Outstation coverage**: Trips across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana. State entry taxes and permit fees, where charged, are billed at actuals.
 - **AIS-140 Telematics Mandate**: 100% of vehicles are equipped with Ministry of Road Transport and Highways (MoRTH) certified AIS-140 GPS telemetry units, providing live geofencing, real-time speed tracking, and passenger emergency SOS panic buttons.
 - **Central Motor Vehicles Rules (CMVR) Speed Governance**: Commercial electronic speed governors restricted to 80 km/h on all high-capacity tourist and passenger buses.
 - **Driver Standards**: Chauffeurs possess minimum 5+ years commercial highway driving records, verified police clearances, and proficiency in English, Hindi, and Kannada.
@@ -36,11 +36,13 @@ Last updated: 23 October 2026 (prices are current).
 - **Price**: ₹4,500 per 8 hr / 80 km; ₹20 per extra km; outstation ₹20–24 per km; driver bata ₹500/day.
 
 ### Vehicle Category A2: Force Urbania Luxury Van (15 & 16 Seater, LWB)
+
+Booking page: https://www.shanvitoursandtravels.com/force-urbania-rental-bangalore
 - **Chassis**: High-Tensile Steel Monocoque Unibody Platform (4,400 mm Long Wheelbase)
 - **Engine**: FM 2.6 CR ED TCIC Turbocharged Intercooled Diesel (Mercedes OM616 Heritage), 115 HP @ 2950 RPM, 350 Nm Torque @ 1400–2200 RPM
 - **Seating Capacity**: 15 to 16 Passengers + 1 Chauffeur
 - **Seat Configuration**: 1x2 and 2x1 Executive Reclining Captain Seats with Retractable Armrests and 32-inch Knee Pitch
-- **Cabin Atmosphere & NVH**: Monocoque acoustic insulation (<62 dBA sound level at 80 km/h cruising), 2,005 mm (6 ft 6 in) interior walk-through standing headroom
+- **Cabin Atmosphere & NVH**: Monocoque acoustic insulation (noticeably quieter than ladder-frame vans), 2,005 mm (6 ft 6 in) interior walk-through standing headroom
 - **Air Conditioning**: Triple-Zone High-Capacity Climate Control with Individual Aircraft-Style Overhead Roof Louvers
 - **Passenger Amenities**: Individual Overhead Consoles with LED Reading Lamps and Dual USB Fast-Charging Ports (Type-A & Type-C) per Seat
 - **Luggage Capacity**: Deep Dedicated Rear Cargo Boot Accommodating 16–18 Full-Size Check-in Trolley Suitcases (24"–28") + Continuous Overhead Aircraft Parcel Bins

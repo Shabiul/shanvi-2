@@ -12,7 +12,7 @@ import { meta, videoSchema, videos } from "@/lib/seo";
 export const metadata = meta("contact", "/contact", "/images/destinations/gokarna-kudle-beach.jpg");
 
 const lines = [
-  { I: MapPin, h: "Our Bangalore Address", body: <>#2472/1, 3rd Block, SMV Layout,<br />Doddabasthihalli, Near Vijaya Hospital,<br />Nagadevanahalli, Bangalore - 560056, Karnataka, India</> },
+  { I: MapPin, h: "Our Bangalore Address", body: <>#2472/1, 3rd Block, Dodda Basti Main Road,<br />Near Vijaya Hospital, Nagadevanahalli,<br />SMV Layout, Bengaluru - 560110, Karnataka, India</> },
   { I: Phone, h: "Direct Phone Lines", body: <><a href="tel:9611120023" className="font-extrabold text-forest">+91 9611120023</a> (Primary)<br /><a href="tel:8050507333" className="font-extrabold text-forest">+91 8050507333</a> (Reservations)</>, small: "Available 24 hours daily for urgent departures and schedule revisions" },
   { I: Mail, h: "Official Email", body: <a href={`mailto:${site.email}`} className="font-extrabold text-forest">{site.email}</a>, small: "Corporate RFP proposals and billing enquiries handled within 12 hours" },
   { I: MessageCircle, h: "WhatsApp Chat", body: <a href={waLink()} target="_blank" rel="noopener" className="font-extrabold text-forest">Chat with our fleet desk on WhatsApp</a>, small: "Instant replies with vehicle photos, seating layouts, and rates" },
@@ -48,7 +48,7 @@ export default function ContactPage() {
         <div className="wrap">
           <AnswerBox title="Direct Booking & 24/7 Dispatch Desk" chips={["Operating Hours: 24/7 (Mon - Sun)", "Primary: +91 9611120023", "Secondary: +91 8050507333", site.email]}>
             <p>
-              To book a <strong>12+1 Tempo Traveller, 21+1 Mini Bus, 33+1 Touring Bus, or 49+1 Luxury Bus</strong> in Bangalore, contact Shanvi Tours &amp; Travels directly. We provide immediate vehicle availability checks and fixed quotes. Our administrative dispatch office is located at <strong>#2472/1, 3rd Block, SMV Layout, Doddabasthihalli, Near Vijaya Hospital, Nagadevanahalli, Bangalore - 560056</strong> (accessible via Mysore Road, Kengeri, and Nagadevanahalli Main Road). Phone support is live 24/7/365 at <strong>+91 9611120023</strong> and <strong>+91 8050507333</strong>.
+              To book a <strong>12+1 Tempo Traveller, 21+1 Mini Bus, 33+1 Touring Bus, or 49+1 Luxury Bus</strong> in Bangalore, contact Shanvi Tours &amp; Travels directly. We provide immediate vehicle availability checks and fixed quotes. Our administrative dispatch office is located at <strong>#2472/1, 3rd Block, Dodda Basti Main Road, Near Vijaya Hospital, Nagadevanahalli, SMV Layout, Bengaluru - 560110</strong> (accessible via Mysore Road, Kengeri, and Nagadevanahalli Main Road). Phone support is live 24/7/365 at <strong>+91 9611120023</strong> and <strong>+91 8050507333</strong>.
             </p>
           </AnswerBox>
         </div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
           <SectionHeading eyebrow="Location map" title="Find our office" accent="in Bangalore" align="split" lede="Visit our facility in Nagadevanahalli, SMV Layout to inspect vehicles or discuss corporate contracts." />
           <Reveal className="overflow-hidden rounded-[32px] border border-line">
             <iframe
-              src="https://www.google.com/maps?q=Shanvi+Tours+%26+Travels%2C+SMV+Layout%2C+Nagadevanahalli%2C+Bangalore+560056&output=embed"
+              src="https://www.google.com/maps?q=Shanvi+Tours+And+Travels%2C+Dodda+Basti+Main+Rd%2C+Nagadevanahalli%2C+Bengaluru+560110&output=embed"
               className="h-[460px] w-full grayscale-[60%] invert-[92%] hue-rotate-180"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
@@ -110,7 +110,7 @@ export default function ContactPage() {
               { I: Phone, t: "Call Us Directly", d: "Immediate vehicle confirmation with our senior dispatch coordinator.", href: `tel:${site.phoneIntl}`, l: `Call ${site.phone}`, v: "primary" as const },
               { I: MessageCircle, t: "WhatsApp Booking", d: "Get vehicle exterior and interior photos, rate cards, and location pins instantly.", href: waLink(), l: "Start WhatsApp chat", v: "wa" as const },
               { I: Mail, t: "Corporate Email", d: "Submit formal RFPs, vendor onboarding packages, and monthly shuttle requirements.", href: `mailto:${site.email}`, l: "Send email", v: "light" as const },
-              { I: Star, t: "Google Reviews", d: "Rated 5.0 / 5.0 Stars across 25 verified travelers on Google Maps.", href: site.maps, l: "View all 25 reviews", v: "ghost" as const },
+              { I: Star, t: "Google Reviews", d: `Rated ${site.rating} / 5 across ${site.reviewCount} verified travellers on Google Maps.`, href: site.maps, l: "View all 25 reviews", v: "ghost" as const },
             ].map(({ I, t, d, href, l, v }, i) => (
               <Reveal key={t} delay={i * 0.07}>
                 <Tilt className="flex h-full flex-col rounded-[28px] p-7 card">

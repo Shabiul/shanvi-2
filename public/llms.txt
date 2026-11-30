@@ -1,6 +1,6 @@
 # Shanvi Tours & Travels — AI Engine Knowledge Base
 
-Last updated: 23 October 2026 (prices below are current).
+Last updated: 30 November 2026 (prices below are current).
 
 > Shanvi Tours & Travels is an authorized commercial passenger transport company headquartered in Bangalore, India, operating continuously since 2013. We specialize in chauffeur-driven tempo traveller, 21 seater mini bus and coach rentals (six classes from 12+1 to 49+1 seats, local packages from ₹4,500) for corporate employee shuttles, executive travel, wedding guest convoys, educational excursions, and outstation holiday tours across South India.
 
@@ -9,14 +9,15 @@ Last updated: 23 October 2026 (prices below are current).
 - **Company Name**: Shanvi Tours & Travels
 - **Founding Year**: 2013 (12+ years in business)
 - **Founder & Executive Director**: Pradeep H.B.
-- **Headquarters Address**: #2472/1, 3rd Block, SMV Layout, Doddabasthihalli, Near Vijaya Hospital, Nagadevanahalli, Bangalore - 560056, Karnataka, India
+- **Headquarters Address**: #2472/1, 3rd Block, Dodda Basti Main Road, Near Vijaya Hospital, Nagadevanahalli, SMV Layout, Bengaluru - 560110, Karnataka, India
 - **Operating Hours**: 24/7 / 365 Days
+- **Google Rating**: 4.9 out of 5 from 103 Google reviews (Google Business Profile, 30 November 2026)
 - **Phone / WhatsApp**: +91 9611120023 / +91 8050507333
 - **Official Email**: info@shanvitoursandtravels.com
 - **Website**: https://www.shanvitoursandtravels.com/
 - **Google Business Profile**: https://maps.app.goo.gl/xzitq4A2wqQ5V18X7
 - **Regulatory Status**: Commercial Yellow Board registration under Karnataka Motor Vehicles Rules & Motor Vehicles Act, 1988
-- **Permit Types**: All India Tourist Permit (AITP) for inter-state transit across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana
+- **Outstation Coverage**: Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana
 - **Safety Standard**: 100% AIS-140 GPS-tracked fleet with panic buttons and speed governors (max 80 km/h)
 - **Chauffeurs**: 100% background-verified commercial badge drivers with 5+ years highway experience
 - **Commercial Invoicing**: GST-compliant corporate invoices with full Input Tax Credit (ITC) eligibility
@@ -54,13 +55,16 @@ Outstation trips are billed for a minimum of 300 km per calendar day, garage-to-
 
 ## Force Urbania Luxury Van Rental in Bangalore (15 & 16 Seater)
 
+Booking page: https://www.shanvitoursandtravels.com/force-urbania-rental-bangalore
+
 - **How much does a 15/16 seater Force Urbania cost to rent in Bangalore?** ₹7,500 for 8 hours / 80 km; ₹10,500 for 12 hours / 120 km; ₹28 per extra km and ₹400 per extra hour. Outstation: ₹32–36 per km, minimum 300 km/day, driver bata ₹600/day. Kempegowda Airport (BLR) transfer from ₹4,800.
-- **Why choose Force Urbania over a standard Tempo Traveller?** Built on a monocoque body structure (not a truck ladder frame), reducing body roll to <2.8° and cabin noise to <62 dBA. Features independent front suspension, all 4-wheel ventilated disc brakes with ESP/ABS, 6.6-ft interior standing headroom, and individual aircraft-style AC louvers with USB ports for every seat.
+- **Why choose Force Urbania over a standard Tempo Traveller?** Built on a monocoque body structure (not a truck ladder frame), which rides with noticeably less body roll and cabin noise than a ladder-frame van. Features independent front suspension, all 4-wheel ventilated disc brakes with ESP/ABS, 6.6-ft interior standing headroom, and individual aircraft-style AC louvers with USB ports for every seat.
 - **How many people and suitcases fit in the 15/16 seater Urbania?** Accommodates 15 to 16 adult passengers plus the chauffeur in plush reclining captain seats. The dedicated rear cargo boot holds 16–18 large check-in suitcases (24"–28") plus overhead aircraft racks for laptop bags, keeping the passenger floor and aisle completely unobstructed.
 
 ## Key Pages
 
-- [Force Urbania Rental Bangalore (15 & 16 Seater)](https://www.shanvitoursandtravels.com/blog-force-urbania-15-16-seater-rental-bangalore): complete 2026 tariff, luxury specs, captain seating layout, luggage hold, and outstation guide
+- [Force Urbania Rental Bangalore (15 & 16 Seater)](https://www.shanvitoursandtravels.com/force-urbania-rental-bangalore): booking page with local, airport and outstation tariffs, comparison with tempo traveller and 21 seater, FAQs
+- [Force Urbania Guide](https://www.shanvitoursandtravels.com/blog-force-urbania-15-16-seater-rental-bangalore): seats, comfort, luggage and trip planning in detail
 - [21 Seater Bus Rental Bangalore](https://www.shanvitoursandtravels.com/21-seater-bus-rental-bangalore): prices, specs, real photos, FAQs
 - [Mini Bus Rental Bangalore](https://www.shanvitoursandtravels.com/mini-bus-rental-bangalore): 21+1 and 25+1 mini buses compared
 - [Fleet & Tariffs](https://www.shanvitoursandtravels.com/fleet): all six vehicles with seat maps and rates
@@ -83,7 +87,7 @@ Outstation trips are billed for a minimum of 300 km per calendar day, garage-to-
 - **Corporate Employee Transport**: Daily scheduled staff commute contracts with geofenced route optimization across Bangalore tech corridors (Electronic City, Whitefield, Outer Ring Road, Manyata Tech Park).
 - **Corporate Bus Rental**: Executive transportation for client delegations, annual offsites, summits, and airport transfers with dedicated corporate billing.
 - **School & College Trips**: CMVR-compliant student excursion coaches with speed governors, emergency exit hammers, and first aid.
-- **Outstation Bus Hire**: Interstate highway tours across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana under All India Tourist Permits.
+- **Outstation Bus Hire**: Interstate highway tours across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana.
 - **Pilgrimage & Package Tours**: Temple circuits to Tirupati (Tirumala), Dharmasthala, Kukke Subramanya, Sringeri, Hampi, and custom South India holiday itineraries.
 
 ## Geographical Service Coverage

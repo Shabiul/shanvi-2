@@ -5,6 +5,7 @@ import { useState } from "react";
 import { CalendarDays, MapPin, Minus, Navigation, Plus, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { vehicleFor, waLink } from "@/lib/content";
+import { recordEnquiry } from "@/lib/enquiry";
 
 const tabs = ["Outstation", "Local", "Airport", "Wedding"] as const;
 
@@ -29,6 +30,15 @@ export function BookingWidget({ className = "" }: { className?: string }) {
       date && `Date: ${date}`,
     ].filter(Boolean);
     window.open(waLink(lines.join("\n")), "_blank", "noopener");
+    recordEnquiry({
+      form: "booking",
+      trip: tab,
+      pax,
+      pickup: from,
+      destination: tab !== "Local" ? to : "",
+      date,
+      service: `${v.seats} ${v.name}`,
+    });
     setSent(true);
     setTimeout(() => setSent(false), 2600);
   };

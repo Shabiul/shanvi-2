@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { Send, X } from "lucide-react";
 import Image from "@/components/img";
 import { vehicleFor, waLink } from "@/lib/content";
+import { recordEnquiry } from "@/lib/enquiry";
 import { ConsentField, consentRecord } from "./legal";
 
 const KEY = "shanvi-enquiry-done";
@@ -76,6 +77,18 @@ export function EnquiryPopup() {
       .filter(Boolean)
       .join("\n");
     window.open(waLink(text), "_blank", "noopener");
+    recordEnquiry({
+      form: "popup",
+      name: f.name,
+      phone: f.phone,
+      pax: f.pax,
+      date: f.date,
+      trip: f.trip,
+      pickup: f.route,
+      service: suggestion ? `${suggestion.seats} ${suggestion.name}` : "",
+      consent: consentRecord(),
+      website: f.website,
+    });
     setSent(true);
     setTimeout(close, 1800);
   };

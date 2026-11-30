@@ -77,10 +77,10 @@ export default function Home() {
         <div className="wrap">
           <AnswerBox
             title="Quick Answer: Bangalore Mini Bus & Bus Rental Services"
-            chips={["12+ Years Operating History", "10,000+ Completed Trips", "100% Yellow Board Fleet", "GST Invoice Compliant", "24/7 Dispatch Support", "5.0 Rating (25 Verified Google Reviews)"]}
+            chips={["12+ Years Operating History", "10,000+ Completed Trips", "100% Yellow Board Fleet", "GST Invoice Compliant", "24/7 Dispatch Support", `${site.rating} Rating (${site.reviewCount} Verified Google Reviews)`]}
           >
             <p>
-              <strong>Shanvi Tours &amp; Travels</strong> (established in 2013) is a licensed commercial passenger transport company located in Nagadevanahalli, Bangalore, offering <strong>12+1 Seater Tempo Travellers, 21+1 Seater Mercedes Mini Buses, 33+1 Seater Touring Buses, and 49+1 Seater Luxury Coaches</strong> with professional, background-verified drivers. Every vehicle in our fleet is commercial Yellow-Board registered under the <strong>Karnataka Motor Vehicles Rules &amp; Motor Vehicles Act, 1988</strong>, fitted with <strong>AIS-140 standard GPS tracking</strong>, dual-zone AC, and pushback seats. We provide 24/7 service with <strong>All India Tourist Permits (AITP)</strong> for local corporate shuttles, weddings, airport pickups, and inter-state outstation tours across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana.
+              <strong>Shanvi Tours &amp; Travels</strong> (established in 2013) is a licensed commercial passenger transport company located in Nagadevanahalli, Bangalore, offering <strong>12+1 Seater Tempo Travellers, 21+1 Seater Mercedes Mini Buses, 33+1 Seater Touring Buses, and 49+1 Seater Luxury Coaches</strong> with professional, background-verified drivers. Every vehicle in our fleet is commercial Yellow-Board registered under the <strong>Karnataka Motor Vehicles Rules &amp; Motor Vehicles Act, 1988</strong>, fitted with <strong>AIS-140 standard GPS tracking</strong>, dual-zone AC, and pushback seats. We provide 24/7 service for local corporate shuttles, weddings, airport pickups, and inter-state outstation tours across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana.
             </p>
           </AnswerBox>
 
@@ -134,7 +134,7 @@ export default function Home() {
       {/* Route map */}
       <section className="relative overflow-hidden py-28">
         <div className="wrap">
-          <SectionHeading eyebrow="Route network" title="Every road" accent="from Bangalore" align="split" lede="Regular interstate highway routes across Karnataka, Kerala, Tamil Nadu, Telangana, and Andhra Pradesh — under All India Tourist Permits." />
+          <SectionHeading eyebrow="Route network" title="Every road" accent="from Bangalore" align="split" lede="Regular highway routes across Karnataka, Kerala, Tamil Nadu, Telangana, and Andhra Pradesh." />
           <RouteMap />
         </div>
       </section>
@@ -218,10 +218,10 @@ export default function Home() {
           <div className="mb-14 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
             <SectionHeading eyebrow="Verified Google reviews" title="What our travellers" accent="say on Google" className="!mb-0" />
             <Reveal className="flex items-center gap-6 rounded-[28px] p-6 card">
-              <p className="display text-7xl text-forest">5.0</p>
+              <p className="display text-7xl text-forest">{site.rating}</p>
               <div>
                 <p className="text-lg tracking-widest text-forest">★★★★★</p>
-                <p className="text-sm text-muted">Based on 25 verified Google reviews</p>
+                <p className="text-sm text-muted">Based on {site.reviewCount} verified Google reviews</p>
                 <a href={site.maps} target="_blank" rel="noopener" className="mt-2 inline-block py-2.5 text-sm font-extrabold text-forest hover:underline">
                   View on Google Maps →
                 </a>
@@ -239,7 +239,7 @@ export default function Home() {
             src="/videos/scene-w1.mp4"
             poster="/images/destinations/gokarna-kudle-beach.jpg"
             title="South India Tour & Luxury Bus Fleet"
-            text="Watch our fleet on outstation tour routes across South India, operating with All India Tourist Permits across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana."
+            text="Watch our fleet on outstation tour routes across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and Telangana."
           />
         </div>
       </section>

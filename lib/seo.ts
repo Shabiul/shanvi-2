@@ -27,7 +27,7 @@ export function social(title: string, description: string, path: string, image =
 }
 
 /** Fallback <lastmod> for pages without their own date; bump when site-wide content changes. */
-export const LASTMOD = "2026-11-05";
+export const LASTMOD = "2026-11-30";
 
 /** Blog posts report the dateModified from their own Article schema. */
 const postLastmod = (p: (typeof posts)[number]) => JSON.stringify(p.schemas).match(/"dateModified":"(\d{4}-\d{2}-\d{2})/)?.[1] ?? LASTMOD;
@@ -75,6 +75,7 @@ export const sitemapPages: SitemapPage[] = [
   { path: "/", priority: 1, changefreq: "weekly", images: [{ src: "/images/destinations/tajmahal-poster.jpg", alt: "Shanvi Tours & Travels South India tour video" }, ...album("21").slice(0, 2), album("12")[0], ...destinations.map((d) => ({ src: d.img, alt: `${d.attraction}, ${d.name} (${d.state}): bus and tempo traveller trips from Bangalore` }))] },
   { path: "/21-seater-bus-rental-bangalore", priority: 0.95, changefreq: "weekly", images: [...album("21"), ...destinations.filter((d) => ["coorg", "chikmagalur", "mysore"].includes(d.slug)).map((d) => ({ src: d.img, alt: `${d.attraction}, ${d.name}: 21 seater bus trip from Bangalore` }))] },
   { path: "/mini-bus-rental-bangalore", priority: 0.9, changefreq: "weekly", images: [...album("21"), ...album("25")] },
+  { path: "/force-urbania-rental-bangalore", priority: 0.9, changefreq: "weekly", images: [] },
   { path: "/fleet", priority: 0.9, changefreq: "weekly", images: fleet.map((v) => v.images[0]) },
   { path: "/services", priority: 0.8, changefreq: "monthly", images: services.map((s) => ({ src: s.image, alt: `${s.title} — Shanvi Tours & Travels Bangalore` })) },
   { path: "/contact", priority: 0.8, changefreq: "monthly", images: [] },

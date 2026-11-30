@@ -5,10 +5,12 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { MessageCircle } from "lucide-react";
 import { waLink } from "@/lib/content";
+import { recordEnquiry } from "@/lib/enquiry";
 import { ConsentField, consentRecord } from "./legal";
 
 const services = [
   ["12+1 Tempo Traveller", "12+1 Seater Tempo Traveller"],
+  ["16 Seater Force Urbania", "15 / 16 Seater Force Urbania"],
   ["21+1 Mini Bus", "21+1 Seater Mini Bus"],
   ["25+1 Mini Coach", "25+1 Seater Mini Coach"],
   ["33+1 Touring Bus", "33+1 Seater Touring Bus"],
@@ -21,7 +23,7 @@ const services = [
   ["Pilgrimage Tour", "Pilgrimage & Temple Circuit"],
   ["Other", "Other Requirement"],
 ] as const;
-const vehicleMap: Record<string, string> = { "12-seater": "12+1 Tempo Traveller", "21-seater": "21+1 Mini Bus", "25-seater": "25+1 Mini Coach", "33-seater": "33+1 Touring Bus", "45-seater": "45+1 Premium Coach", "49-seater": "49+1 Luxury Bus" };
+const vehicleMap: Record<string, string> = { "12-seater": "12+1 Tempo Traveller", urbania: "16 Seater Force Urbania", "21-seater": "21+1 Mini Bus", "25-seater": "25+1 Mini Coach", "33-seater": "33+1 Touring Bus", "45-seater": "45+1 Premium Coach", "49-seater": "49+1 Luxury Bus" };
 
 export function ContactForm() {
   const params = useSearchParams();
@@ -41,6 +43,7 @@ export function ContactForm() {
     if (form.website) return; // honeypot
     const text = ["New enquiry from shanvitoursandtravels.com", "", `Name: ${form.name}`, `Phone: ${form.phone}`, form.email && `Email: ${form.email}`, form.service && `Service: ${form.service}`, `Message: ${form.message}`, "", consentRecord()].filter(Boolean).join("\n");
     window.open(waLink(text), "_blank", "noopener");
+    recordEnquiry({ form: "contact", name: form.name, phone: form.phone, email: form.email, service: form.service, message: form.message, consent: consentRecord(), website: form.website });
     setSent(true);
     setTimeout(() => setSent(false), 3000);
   };

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 /** Version of the privacy notice; forms record it with each consent. Bump when the policy changes. */
-export const PRIVACY_VERSION = "2026-10-23";
+export const PRIVACY_VERSION = "2026-11-30";
 
 /** Line appended to each enquiry so we can show when and to which notice the person consented (DPDP Act s.6(10)). */
 export const consentRecord = () => `Consent: privacy notice v${PRIVACY_VERSION} accepted on website form, ${new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST`;
@@ -18,7 +18,7 @@ export function ConsentField({ id }: { id: string }) {
   return (
     <div className="mt-4 rounded-xl border border-line bg-paper p-3.5 text-xs leading-relaxed">
       <p className="text-muted">
-        <strong className="text-ink">Privacy notice:</strong> we use your name, phone number and trip details only to reply to this enquiry and arrange your trip. They reach us through WhatsApp when you press send; this website does not store them. You can access, correct or erase your data, or withdraw consent, anytime by messaging us.
+        <strong className="text-ink">Privacy notice:</strong> we use your name, phone number and trip details only to reply to this enquiry and arrange your trip. When you press send, they open in WhatsApp and are also saved to our enquiry register (a Google Sheet), so we can follow up even if the WhatsApp message is not sent. You can access, correct or erase your data, or withdraw consent, anytime by messaging us.
       </p>
       <label htmlFor={id} className="mt-3 flex cursor-pointer items-start gap-3 font-semibold text-ink">
         <input id={id} type="checkbox" required className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer accent-[#0f5b46]" />

@@ -4,7 +4,7 @@ import Image from "@/components/img";
 import Link from "next/link";
 import { AnimatePresence, motion, useInView, useScroll, useTransform } from "motion/react";
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, Briefcase, GraduationCap, Heart, Landmark, Play, Plus, Route, Star, Users, X } from "lucide-react";
+import { ArrowUpRight, Briefcase, GraduationCap, Heart, Landmark, Play, Plus, Route, Users, X } from "lucide-react";
 import { services, stats, process, waLink, site } from "@/lib/content";
 import { reviews } from "@/lib/generated";
 import { Counter, Reveal, VelocityMarquee } from "./motion";
@@ -171,10 +171,9 @@ function ReviewCard({ r }: { r: (typeof reviews)[number] }) {
           <p className="font-extrabold text-ink">{r.name}</p>
           <p className="text-xs text-subtle">{r.date ? `${new Date(r.date).toLocaleDateString("en-IN", { month: "short", year: "numeric", timeZone: "Asia/Kolkata" })} · ` : ""}Google</p>
         </div>
-        <span className="ml-auto flex text-gold" aria-label={`${r.rating} out of 5 stars`}>
-          {Array.from({ length: r.rating }).map((_, i) => (
-            <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" />
-          ))}
+        {/* Text stars, not 5 SVG icons per card: the marquee renders every card twice, and SVG stars added ~150 KB of HTML. */}
+        <span className="ml-auto text-[15px] leading-none tracking-[0.12em] text-gold" role="img" aria-label={`${r.rating} out of 5 stars`}>
+          {"★".repeat(r.rating)}
         </span>
       </div>
       <p className="mt-4 whitespace-normal text-[15px] leading-relaxed text-body">&ldquo;{r.text}&rdquo;</p>
