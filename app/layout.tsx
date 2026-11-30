@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Manrope } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { Providers, Cursor, ScrollProgress } from "@/components/motion";
 import { PhotoViewer } from "@/components/photo-viewer";
@@ -55,6 +56,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <PhotoViewer />
           <EnquiryPopup />
         </Providers>
+        {/* Microsoft Clarity (project zlmpvtklj7, linked to Bing Webmaster Tools). Disclosed in the Privacy Policy. */}
+        <Script id="ms-clarity" strategy="afterInteractive">
+          {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zlmpvtklj7");`}
+        </Script>
       </body>
     </html>
   );
